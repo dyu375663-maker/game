@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 진상 판독기",
+  "description": "서류 속 모순을 찾아 승인·거절하고 시급을 지키는 단일 index.html 심야 편의점 검수 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
